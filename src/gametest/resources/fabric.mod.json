@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "toggleableitemframes-test",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "net.iamaprogrammer.toggleableitemframes.test.FrameGameTest"
+    ],
+    "fabric-client-gametest": [
+      "net.iamaprogrammer.toggleableitemframes.test.FrameClientTest"
+    ]
+  }
+}
